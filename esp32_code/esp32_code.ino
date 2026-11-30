@@ -23,7 +23,7 @@ const char* password = WIFI_PASSWORD;
 //     "http://44.211.83.193/si_v2/api"
 // En tu computadora con XAMPP (misma red WiFi que la caja):
 //     "http://192.168.1.15/esp32-attendance-system/api"
-const String serverBaseUrl = "http://192.168.1.85/esp32-attendance-system/api";
+const String serverBaseUrl = "http://192.168.X.XX/esp32-attendance-system/api";
 
 // =========================================================================
 // --- IDENTIFICADOR ÚNICO DE ESTA CAJA ---
