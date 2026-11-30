@@ -1,0 +1,47 @@
+/* Área del docente: complementa alumno.css (misma paleta y estructura) */
+.al-cards.two { grid-template-columns: repeat(2, 1fr); }
+.al-card-icon.dc-red { color: #c0392b; }
+.dc-mini { display: block; font-size: .68rem; color: var(--al-gris); margin-top: 2px; }
+.dc-crit { color: #b3261e; font-weight: 600; }
+.dc-gap { margin-top: 22px; }
+.dc-gap-s { margin-top: 22px !important; }
+.dc-h2 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+.dc-two-narrow { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) !important; }
+
+/* Pestañas de grupo (2-1, 3-2 ...) */
+.dc-tabs { display: flex; justify-content: flex-end; gap: 4px; margin: 0 8px -1px 0; position: relative; z-index: 1; }
+.dc-tabs a { padding: 7px 24px; border-radius: 12px 12px 0 0; background: var(--al-menta); font-weight: 600; font-size: .85rem; color: #1b1b1f; }
+.dc-tabs a:hover { background: #cdeae2; }
+.dc-tabs a.on { background: #0E9F7E; color: #fff; }
+
+/* Botones de acción */
+.al-btn.green { background: #0E9F7E; color: #fff !important; }
+.al-btn.green:hover { background: #0b7d63; }
+.al-btn.red { background: #a8120f; color: #fff !important; }
+.al-btn.red:hover { background: #860d0b; }
+.al-chip { display: inline-block; background: #fff; border-radius: 8px; padding: 4px 16px; font-size: .74rem; color: #1b1b1f !important; }
+.al-chip:hover { background: var(--al-menta-fuerte); }
+
+/* Detalle del justificante */
+.dc-box { background: #fff; border-radius: 14px; padding: 16px 20px; margin: 14px 0; }
+.dc-box-menta { background: #f4fbf9; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dc-box dt { font-size: .7rem; color: var(--al-gris); }
+.dc-box dd { margin: 2px 0 0; font-weight: 500; font-size: .85rem; overflow-wrap: anywhere; }
+.dc-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.dc-box hr { border: 0; border-top: 1px solid #e3ecea; margin: 14px 0; }
+.dc-comment { display: flex; flex-direction: column; gap: 7px; font-size: .8rem; font-weight: 600; margin-top: 18px; }
+.dc-comment textarea { background: #fff; border: 1px solid #d3e7e1; border-radius: 10px; padding: 10px 12px; font: inherit; font-weight: 400; resize: vertical; outline: none; }
+.dc-btns { display: inline-flex; gap: 12px; }
+
+/* Ventana para enviar mensaje */
+.dc-dialog { border: 0; border-radius: 20px; padding: 24px 26px; width: min(92vw, 460px); background: var(--al-menta); font-family: inherit; box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); }
+.dc-dialog::backdrop { background: rgba(60, 5, 64, .45); }
+.dc-dialog textarea { width: 100%; margin-top: 12px; background: #fff; border: 1px solid #d3e7e1; border-radius: 10px; padding: 10px 12px; font: inherit; resize: vertical; outline: none; }
+
+@media (max-width: 640px) {
+    .al-cards.two { grid-template-columns: 1fr; }
+    .dc-box-menta, .dc-row { grid-template-columns: 1fr; }
+    .dc-two-narrow { grid-template-columns: 1fr !important; }
+    .dc-tabs { margin-right: 0; }
+}
+.al-badge.mute { background: #e3e3e8; border-color: #b5b5c0; color: #3d3d4a; }

@@ -1,0 +1,17 @@
+# Llaves y credenciales — NUNCA subir a un repositorio
+*.pem
+*.key
+.env
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+
+# Dependencias del prototipo en Node
+node_modules/
+
+# Archivos subidos por los usuarios (fotos de justificantes)
+uploads/
+
+# Datos privados del WiFi del ESP32
+esp32_code/secrets.h

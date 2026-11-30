@@ -1,0 +1,27 @@
+/* Área del administrador: Docentes, Clases y Cajas ESP32 (reutiliza alumno.css / docente.css) */
+.ad-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 22px; }
+.ad-top.one { grid-template-columns: minmax(0, 420px); }
+.ad-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 22px; }
+.ad-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; }
+.ad-hr { border: 0; border-top: 1px solid #cfe5df; margin: 14px 0 0; }
+.ad-back { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; color: var(--al-verde-texto); margin-top: 6px; }
+.ad-ro { background: #d9e7e3 !important; color: var(--al-gris) !important; }
+.ad-pill { display: inline-flex; align-items: center; gap: 8px; }
+.ad-iconbtn { background: none; border: 0; cursor: pointer; color: #222; font-size: 1.15rem; padding: 6px; border-radius: 8px; }
+.ad-iconbtn:hover { background: rgba(106,11,111,.1); }
+.ad-days { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.ad-days label { flex-direction: row !important; align-items: center; gap: 6px !important; font-weight: 400 !important; }
+.al-form .ad-days input { width: auto; accent-color: var(--al-morado-claro); }
+.al-btn.ghost { background: #fff; border-color: #d3e7e1; color: var(--al-texto) !important; }
+.al-btn.green { background: #0E9F7E; color: #fff !important; }
+.al-btn.small { padding: 5px 16px; font-size: .75rem; }
+.al-btn.danger { background: #fff; border-color: #e3a9a9; color: #8a1c1c !important; }
+.al-table input[type=checkbox] { width: 15px; height: 15px; accent-color: var(--al-morado-claro); }
+.ad-edit { color: #333; font-size: .95rem; }
+.ad-tools-row { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: 12px; }
+@media (max-width: 900px) { .ad-top, .ad-grid3, .ad-grid2 { grid-template-columns: 1fr; } }
+.al-card-label { font-size: .95rem; font-weight: 500; color: #1b1b1f; }
+/* Tarjetas superiores del admin: tarjetas separadas, no una franja */
+body.admin .al-cards { background: none; box-shadow: none; padding: 0; gap: 16px; }
+body.admin .al-card { border-radius: 22px; padding: 18px 26px; justify-content: flex-start; box-shadow: 0 10px 22px -14px rgba(106,11,111,.35); }
+body.admin .al-card.selected { box-shadow: 0 10px 22px -10px rgba(31,184,147,.7); }
